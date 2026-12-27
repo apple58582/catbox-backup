@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CatBox Backup</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f172a;
+        --card: #1e293b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #334155;
+        --accent: #60a5fa;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 48px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    h1 { margin-top: 0; font-size: 1.8rem; }
+    h2 { margin-top: 1.6rem; font-size: 1.2rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>CatBox Backup</h1>
+    <p>
+      <strong>CatBox Backup</strong> is a personal desktop backup integration for the CatBox workspace.
+      It creates encrypted incremental snapshots of local workspace data and synchronizes them to the user's own Google Drive account.
+    </p>
+
+    <h2>What CatBox Backup Does</h2>
+    <ul>
+      <li>Creates encrypted local snapshots of CatBox workspace files and configurations.</li>
+      <li>Uploads, verifies, and restores snapshots stored in the user's personal Google Drive folder (<code>CatBox/snapshots</code>).</li>
+      <li>Runs scheduled local backup, retention cleanup, and restore verification directly on the user's own computer.</li>
+    </ul>
+
+    <h2>Google Drive Data Usage</h2>
+    <p>
+      CatBox Backup accesses Google Drive solely after explicit OAuth 2.0 consent from the user, and only to store, list, prune, and restore the user's own backup snapshots. All data stays between the user's local machine and their personal Google Drive.
+    </p>
+
+    <h2>Privacy Policy</h2>
+    <p>
+      You can read the full <a href="https://apple58582.github.io/catbox-backup/privacy.html">Privacy Policy</a> for details on how Google user data is handled.
+    </p>
+
+    <footer>
+      CatBox Backup &middot; <a href="https://apple58582.github.io/catbox-backup/privacy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
